@@ -1,5 +1,28 @@
 # API testing with Postman and Newman
  
+COMPANY : CODTECH IT SOLUTIONS
+
+NAME : ANAND MISHRA
+
+INTERN ID : CTISAR00
+
+DOMAIN : PYTHON PROGRAMMING
+
+DURATION : 4 WEEKS
+
+MENTOR : NEELA SANTOSH
+
+
+
+
+
+
+
+
+
+
+
+
 [![Build Status](https://dev.azure.com/AutomationsTools/Execution/_apis/build/status/Postman-Newman?branchName=main)](https://dev.azure.com/AutomationsTools/Execution/_build/latest?definitionId=8&branchName=main)
 
 * *Postman* is a lightweight API testing solution. Its predominantly used for Testing but can be used for API developments too. 
@@ -36,9 +59,9 @@ Here we will use the `Tests` section of a Request in Postman.
 If the response of the Create User is :
 ```json
 {
-    "first_name": "Ashish",
-    "last_name": "Ghosh",
-    "email": "Ashish.Ghosh@jsonserver.com",
+    "first_name": "Anand ",
+    "last_name": "Mishra",
+    "email": "anandmishra3451@gmail.com",
     "id": 3
 }
 ```
